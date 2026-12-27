@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "wellness-exams",
+    "cardName": "Wellness Care",
+    "cardText": "Preventive checkups, vaccines, and lifelong health planning.",
+    "title": "Wellness Exams",
+    "meta": "Every visit",
+    "summary": "Routine health checks focused on prevention, early detection, and long-term wellbeing.",
+    "image": "/images/wellness.jpg",
+    "alt": "Veterinarian examining a beagle",
+    "about": {
+      "title": "A complete picture of your pet’s health",
+      "body": [
+        "A nose-to-tail physical exam, a conversation about nutrition and activity, and a review of preventive care. We discuss any changes you’ve noticed and recommend next steps suited to your pet’s age and lifestyle.",
+        "Book a wellness visit for routine checkups, a newly adopted pet, or questions about everyday health. Tell us about changes in appetite, weight, behavior, or energy when you book."
+      ]
+    },
+    "visit": {
+      "title": "A thoughtful, unhurried visit",
+      "body": [
+        "We start by listening to your concerns, review your pet’s history, and perform an examination. Your veterinarian explains the findings and discusses any recommended tests or follow-up before you decide how to proceed.",
+        "Bring previous medical records, a list of medications and supplements, and any questions you want to cover. Keep dogs on a leash and cats secure in a carrier."
+      ]
+    }
+  },
+  {
+    "slug": "diagnostics",
+    "cardName": "Diagnostics",
+    "cardText": "Accurate, timely testing to understand and treat health concerns.",
+    "title": "Diagnostics",
+    "meta": "Same-day results",
+    "summary": "In-clinic testing and imaging to help understand what is happening quickly and clearly.",
+    "image": "/images/diagnostics.jpg",
+    "alt": "Diagnostics",
+    "about": {
+      "title": "Answers that guide the care plan",
+      "body": [
+        "Your veterinarian may recommend laboratory testing or imaging based on an examination and your pet’s history. We explain what each proposed test can help us understand.",
+        "Diagnostics may support investigation of new symptoms, routine screening, or monitoring an existing condition. Contact the team to discuss the right appointment for your concerns."
+      ]
+    },
+    "visit": {
+      "title": "From questions to next steps",
+      "body": [
+        "We review the reason for testing, discuss the recommended options, and explain collection or imaging requirements. When results are available, we discuss their meaning and any follow-up.",
+        "Bring records and a medication list. Some tests have specific preparation requirements; confirm these with the team before your visit rather than changing your pet’s routine yourself."
+      ]
+    }
+  },
+  {
+    "slug": "surgery",
+    "cardName": "Surgery",
+    "cardText": "Safe, advanced surgical care with a focus on comfort and recovery.",
+    "title": "Surgery",
+    "meta": "Planned in advance",
+    "summary": "Common soft-tissue procedures performed with careful monitoring and follow-up.",
+    "image": "/images/surgery.jpg",
+    "alt": "Surgery",
+    "about": {
+      "title": "Care before, during, and after",
+      "body": [
+        "A surgical consultation, an individualized plan, and clear discussion of the proposed procedure. The team explains preparation, monitoring, pain management, and follow-up appropriate to the procedure.",
+        "A consultation helps determine whether surgery is appropriate and what other options may be available. We review your pet’s history, current health, and your questions before planning treatment."
+      ]
+    },
+    "visit": {
+      "title": "Know what to expect",
+      "body": [
+        "We discuss the procedure and estimate, arrange any recommended assessment, and provide preparation instructions. At discharge, you receive guidance for home care and the next check-in.",
+        "Follow the clinic’s instructions for food, medications, arrival, and pickup. Prepare a quiet recovery area and ask the team about activity limits and when to contact us with concerns."
+      ]
+    }
+  },
+  {
+    "slug": "vaccinations",
+    "cardName": "Vaccinations",
+    "cardText": "Personalized vaccination plans to protect your pet throughout life.",
+    "title": "Vaccinations",
+    "meta": "Dogs & cats",
+    "summary": "Core and lifestyle-based vaccinations tailored to your pet's needs.",
+    "image": "/images/vaccinations.jpg",
+    "alt": "Veterinarian gently vaccinating a calm tan dog",
+    "about": {
+      "title": "Protection tailored to their life",
+      "body": [
+        "A review of vaccination records, a health assessment, and a personalized discussion of recommended vaccines. Your pet’s age, activities, travel, and exposure help guide the plan.",
+        "Schedule a visit for a new puppy or kitten, a booster reminder, or a change in lifestyle such as boarding or travel. We can help review incomplete or unfamiliar vaccine records."
+      ]
+    },
+    "visit": {
+      "title": "A clear plan, from the first visit",
+      "body": [
+        "We check your pet’s health and discuss which vaccines may be appropriate. We explain the proposed schedule, answer your questions, and provide guidance on what to watch for after the appointment.",
+        "Bring any vaccination certificates and let us know about previous reactions, current medications, or upcoming travel. Ask the team about timing and documentation when you book."
+      ]
+    }
+  },
+  {
+    "slug": "dental-care",
+    "cardName": "Dental Care",
+    "cardText": "Oral health checks and dental care for a healthier, happier pet.",
+    "title": "Dental Care",
+    "meta": "By appointment",
+    "summary": "Oral exams, professional cleaning, and treatment for common dental issues.",
+    "image": "/images/dental-care.jpg",
+    "alt": "Veterinarian examining a Labrador’s teeth",
+    "about": {
+      "title": "Comfort starts with a healthy mouth",
+      "body": [
+        "An oral assessment, a discussion of dental concerns, and recommendations for home care or further treatment. When a procedure is advised, we explain the proposed plan and estimate.",
+        "Book an assessment if you notice bad breath, changes in chewing, visible buildup, or discomfort around the mouth. An examination helps us understand what may be happening."
+      ]
+    },
+    "visit": {
+      "title": "Understand the next step",
+      "body": [
+        "Your veterinarian checks the mouth as your pet allows and discusses the findings. If a dental procedure is recommended, the team walks you through preparation, monitoring, and recovery before scheduling.",
+        "Share changes in appetite or chewing and bring a current medication list. Do not change feeding or medication routines unless the clinic gives you specific instructions."
+      ]
+    }
+  },
+  {
+    "slug": "senior-pet-care",
+    "cardName": "Senior Pet Care",
+    "cardText": "Support for mobility, nutrition, and your pet’s changing needs.",
+    "title": "Senior Pet Care",
+    "meta": "Ages 7 and up",
+    "summary": "Ongoing support for mobility, nutrition, chronic conditions, and changing needs.",
+    "image": "/images/senior-care.jpg",
+    "alt": "Senior black Labrador receiving a gentle wellness examination",
+    "about": {
+      "title": "Support for their next chapter",
+      "body": [
+        "A review of mobility, comfort, nutrition, behavior, and ongoing health needs. Your veterinarian may recommend screening or monitoring based on your pet’s history and examination.",
+        "Book a visit to review changes in movement, sleep, appetite, weight, or daily habits. Regular conversations help build a care plan that evolves with your pet."
+      ]
+    },
+    "visit": {
+      "title": "A plan built around everyday life",
+      "body": [
+        "We listen to what life at home looks like, examine your pet, and discuss priorities together. Recommendations may include further assessment, practical home adjustments, or follow-up monitoring.",
+        "Bring medication details and notes about changes in daily routines. Short videos of movement or unusual behavior can help you explain concerns during the appointment."
+      ]
+    }
+  }
+]
